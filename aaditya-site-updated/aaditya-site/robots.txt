@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aaditya.com.np/sitemap.xml
