@@ -12,7 +12,7 @@
 <meta property="og:description" content="AI/ML and cloud projects by Aaditya Kumar Sah.">
 <meta property="og:url" content="https://aaditya.com.np/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aaditya Kumar Sah","alternateName":"Aaditya Sah","url":"https://aaditya.com.np/","sameAs":["https://github.com/Aaditya01-sah"],"jobTitle":"Computer Engineering Student","alumniOf":{"@type":"CollegeOrUniversity","name":"Tribhuvan University"},"knowsAbout":["Artificial Intelligence","Machine Learning","Cloud Computing"],"address":{"@type":"PostalAddress","addressCountry":"NP"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aaditya Kumar Sah","alternateName":"Aaditya Sah","url":"https://aaditya.com.np/","sameAs":["https://github.com/Aaditya01-sah"],"image":"https://aaditya.com.np/images/profile.jpg","jobTitle":"Computer Engineering Student","alumniOf":{"@type":"CollegeOrUniversity","name":"Tribhuvan University"},"knowsAbout":["Artificial Intelligence","Machine Learning","Cloud Computing"],"address":{"@type":"PostalAddress","addressCountry":"NP"}}</script>
 <style>
 :root{
   --bg:#f6f7fb;--surface:#ffffff;--text:#151a26;--muted:#5b6478;--line:rgba(20,26,38,.12);
@@ -315,6 +315,19 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 /* dot-matrix name */
 .dotname{width:100%;margin:4px 0 6px}
 .dotname canvas{display:block;width:100%;touch-action:pan-y}
+
+/* profile photo */
+.hero{position:relative}
+.pfp{position:absolute;top:84px;right:0;width:190px;aspect-ratio:3/4;border-radius:18px;padding:4px;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 18px 50px var(--glow1);
+  animation:pfpfloat 6s ease-in-out infinite;transition:transform .4s,box-shadow .4s;z-index:2}
+.pfp img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:14px;background:var(--surface)}
+.pfp:hover{transform:rotate(-2deg) scale(1.05);box-shadow:0 24px 60px var(--glow2);animation-play-state:paused}
+@keyframes pfpfloat{50%{transform:translateY(-8px)}}
+@media (max-width:900px){
+  .pfp{position:relative;top:auto;right:auto;width:120px;margin:0 0 14px}
+}
+@media (prefers-reduced-motion:reduce){.pfp{animation:none}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -347,6 +360,7 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 
 <main id="top" class="wrap">
   <section class="hero reveal">
+    <div class="pfp"><img src="images/profile.jpg" alt="Photo of Aaditya Kumar Sah" width="420" height="560" loading="eager"></div>
     <div class="dotname"><canvas id="dotname" role="img" aria-label="Aaditya Kumar Sah"></canvas></div>
     <div class="eyebrow intro">Computer Engineering Student</div>
     <h1>I’m building skills in AI, ML and the cloud.</h1>
@@ -473,11 +487,11 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
     <h2>Experience &amp; skills</h2>
     <h4 class="sub">Experience</h4>
     <div class="tl">
-      <div class="job"><div class="when">Dec 2026 – Present</div><h3>AI Engineer Intern · SkillMe</h3><ul><li>Working as an AI Engineer intern, contributing to AI-related projects and development.</li></ul></div>
+      <div class="job"><div class="when">Dec 2026 – Present</div><h3>AI Engineer Intern · Skill Me</h3><ul><li>Learning and applying Large Language Model (LLM) concepts including prompt engineering, fine-tuning, and model evaluation.</li><li>Building Retrieval-Augmented Generation (RAG) pipelines to ground LLM responses in custom knowledge bases.</li><li>Exploring vector databases, embedding models, and document chunking strategies for production RAG systems.</li><li>Documenting experiments and findings to support the team's AI product development.</li></ul></div>
       <div class="job"><div class="when">Oct – Dec 2026 · 3 months</div><h3>Marketing Executive Intern · Anbe Tech Solution</h3><ul><li>Handled customer calls, answering questions and passing client needs on to the team.</li><li>Designed templates for marketing and customer communication.</li><li>Coordinated with the team to keep tasks and follow-ups on track.</li><li>Collaborated with different software engineers to understand the products and explain them clearly to customers.</li></ul></div>
     </div>
     <h4 class="sub" style="margin-top:34px">Technical skills</h4>
-    <div class="skills"><div class="sk-group"><h5>Languages</h5><div class="sk-row"><span class="sk"><i style="--c:#3776ab;--t:#fff">Py</i><b>Python</b></span><span class="sk"><i style="--c:#00599c;--t:#fff">C++</i><b>C / C++</b></span><span class="sk"><i style="--c:#f7df1e;--t:#222">JS</i><b>JavaScript</b></span></div></div><div class="sk-group"><h5>AI / ML</h5><div class="sk-row"><span class="sk"><i style="--c:#ff6f00;--t:#fff">TF</i><b>TensorFlow</b></span><span class="sk"><i style="--c:#d00000;--t:#fff">K</i><b>Keras</b></span><span class="sk"><i style="--c:#f7931e;--t:#222">sk</i><b>scikit-learn</b></span><span class="sk"><i style="--c:#2f9e5b;--t:#fff">CV</i><b>OpenCV</b></span><span class="sk"><i style="--c:#150458;--t:#fff">Pd</i><b>Pandas</b></span><span class="sk"><i style="--c:#4dabcf;--t:#082a38">Np</i><b>NumPy</b></span></div></div><div class="sk-group"><h5>Web &amp; backend</h5><div class="sk-row"><span class="sk"><i style="--c:#092e20;--t:#fff">dj</i><b>Django REST</b></span><span class="sk"><i style="--c:#61dafb;--t:#0b2530">Re</i><b>React.js</b></span><span class="sk"><i style="--c:#5b5bf0;--t:#fff">API</i><b>REST APIs</b></span></div></div><div class="sk-group"><h5>Databases</h5><div class="sk-row"><span class="sk"><i style="--c:#00758f;--t:#fff">My</i><b>MySQL</b></span><span class="sk"><i style="--c:#003b57;--t:#fff">SQ</i><b>SQLite</b></span></div></div><div class="sk-group"><h5>Tools</h5><div class="sk-row"><span class="sk"><i style="--c:#f05032;--t:#fff">Git</i><b>Git</b></span><span class="sk"><i style="--c:#24292f;--t:#fff">GH</i><b>GitHub</b></span></div></div><div class="sk-group"><h5>Cloud (learning)</h5><div class="sk-row"><span class="sk"><i style="--c:#ff9900;--t:#222">aws</i><b>AWS</b></span><span class="sk"><i style="--c:#2496ed;--t:#fff">Dk</i><b>Docker</b></span></div></div></div>
+    <div class="skills"><div class="sk-group"><h5>Languages</h5><div class="sk-row"><span class="sk"><i style="--c:#3776ab;--t:#fff">Py</i><b>Python</b></span><span class="sk"><i style="--c:#00599c;--t:#fff">C++</i><b>C / C++</b></span><span class="sk"><i style="--c:#f7df1e;--t:#222">JS</i><b>JavaScript</b></span></div></div><div class="sk-group"><h5>AI / ML</h5><div class="sk-row"><span class="sk"><i style="--c:#ff6f00;--t:#fff">TF</i><b>TensorFlow</b></span><span class="sk"><i style="--c:#d00000;--t:#fff">K</i><b>Keras</b></span><span class="sk"><i style="--c:#f7931e;--t:#222">sk</i><b>scikit-learn</b></span><span class="sk"><i style="--c:#2f9e5b;--t:#fff">CV</i><b>OpenCV</b></span><span class="sk"><i style="--c:#150458;--t:#fff">Pd</i><b>Pandas</b></span><span class="sk"><i style="--c:#4dabcf;--t:#082a38">Np</i><b>NumPy</b></span><span class="sk"><i style="--c:#7c3aed;--t:#fff">LLM</i><b>LLMs</b></span><span class="sk"><i style="--c:#0f766e;--t:#fff">RAG</i><b>RAG</b></span></div></div><div class="sk-group"><h5>Web &amp; backend</h5><div class="sk-row"><span class="sk"><i style="--c:#092e20;--t:#fff">dj</i><b>Django REST</b></span><span class="sk"><i style="--c:#61dafb;--t:#0b2530">Re</i><b>React.js</b></span><span class="sk"><i style="--c:#5b5bf0;--t:#fff">API</i><b>REST APIs</b></span></div></div><div class="sk-group"><h5>Databases</h5><div class="sk-row"><span class="sk"><i style="--c:#00758f;--t:#fff">My</i><b>MySQL</b></span><span class="sk"><i style="--c:#003b57;--t:#fff">SQ</i><b>SQLite</b></span></div></div><div class="sk-group"><h5>Tools</h5><div class="sk-row"><span class="sk"><i style="--c:#f05032;--t:#fff">Git</i><b>Git</b></span><span class="sk"><i style="--c:#24292f;--t:#fff">GH</i><b>GitHub</b></span></div></div><div class="sk-group"><h5>Cloud (learning)</h5><div class="sk-row"><span class="sk"><i style="--c:#ff9900;--t:#222">aws</i><b>AWS</b></span><span class="sk"><i style="--c:#2496ed;--t:#fff">Dk</i><b>Docker</b></span></div></div></div>
   </section>
 
   <section id="blog" class="reveal">
@@ -766,7 +780,7 @@ try { const t = localStorage.getItem('theme'); if (t) root.setAttribute('data-th
       '  skills        what I work with',
       '  projects      my three projects (with repo links)',
       '  education     study and certification',
-      '  experience    internship at Anbe Tech',
+      '  experience    internships at Skill Me &amp; Anbe Tech',
       '  contact       email, WhatsApp, GitHub',
       '  resume        open my resume',
       '  neofetch      quick summary card',
@@ -781,7 +795,7 @@ try { const t = localStorage.getItem('theme'); if (t) root.setAttribute('data-th
     whoami(){ lines(['aaditya: computer engineering student, AI/ML + cloud']); },
     skills(){ lines([
       '<span class="hl">Languages</span>   Python, C/C++, JavaScript',
-      '<span class="hl">AI / ML</span>      TensorFlow, Keras, scikit-learn, OpenCV, Pandas, NumPy',
+      '<span class="hl">AI / ML</span>      TensorFlow, Keras, scikit-learn, OpenCV, Pandas, NumPy, LLMs, RAG',
       '<span class="hl">Web</span>          Django REST, React.js, REST APIs',
       '<span class="hl">Databases</span>    MySQL, SQLite',
       '<span class="hl">Tools</span>        Git, GitHub',
@@ -791,6 +805,8 @@ try { const t = localStorage.getItem('theme'); if (t) root.setAttribute('data-th
     repos(){ lines(['Repositories:'].concat(REPOS.map(r => '• ' + esc(r[0]) + '  ' + link(r[1], r[1].replace('https://', ''))), ['More at ' + link(GH + '?tab=repositories', GH.replace('https://', '') + '?tab=repositories')])); },
     education(){ lines(['<span class="hl">Bachelor in Computer Engineering</span>, Tribhuvan University (ACEM), 2024 - 2028 (expected)', '<span class="hl">AWS Certified Cloud Practitioner</span> (CLF-C02)']); },
     experience(){ lines([
+      '<span class="hl">AI Engineer Intern</span>, Skill Me (Dec 2026 – Present)',
+      '• Learning LLMs, RAG pipelines, vector databases and embedding models',
       '<span class="hl">Marketing Executive Intern</span>, Anbe Tech Solution (Oct - Dec 2026)',
       '• Handled customer calls and passed client needs to the team',
       '• Designed templates for marketing and customer communication',
